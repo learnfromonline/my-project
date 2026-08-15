@@ -6,7 +6,8 @@
         <groupId>com.kk</groupId>
         <artifactId>maven-web-application-kkfunda</artifactId>
         <packaging>war</packaging>
-        <version>0.0.1-snapshot</version>
+       <version>0.0.1-SNAPSHOT</version>
+
 
         <name>maven-web-application</name>
 
