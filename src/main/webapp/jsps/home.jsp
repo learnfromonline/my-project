@@ -34,13 +34,13 @@ out.println("Server Host Name :: "+inetAddress.getHostName());
 		<img src="images/kkfunda.jpg" alt="" width="100">
 	</span>
 	<span style="font-weight: bold;">
-		KK FUNDA, 
-		Martha Halli, Banglore,
-		Bangalore,
+		HARIDEEP TAILPRS, 
+		Thirumalagiri,
+		SURYAPET,
 		+91-9676831734,+91-9676831734
-		kkeducationblr@gmail.com
+		harideeptailors@gmail.com
 		<br>
-		<a href="mailto:kkeducation@gmail.com">Mail to KK FUNDA</a>
+		<a href="mailto:harideeptailors@gmail.com">Mail to Harideep Tailors</a>
 	</span>
 </div>
 <hr>
